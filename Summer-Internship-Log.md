@@ -9,7 +9,9 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
 
-I then reviewed these two links Alise gave to familiarize myself with XML parsing: <https://www.w3schools.com/xml/> and <https://www.datacamp.com/community/tutorials/python-xml-elementtree>
+Alise gave me two links to familiarize myself with XML parsing: <https://www.w3schools.com/xml/> and <https://www.datacamp.com/community/tutorials/python-xml-elementtree>
+
+I am having a little trouble understanding why someone would use attributes rather than just elements, but in the first link's [attribute section](https://www.w3schools.com/xml/xml_attributes.asp), it mentioned "... that metadata (data about data) should be stored as attributes, and the data itself should be stored as elements." This helped clear up some of the confusion.
 
 Kai also gave me a link to his XML parsing example to look through: <https://github.com/kaiiam/amazon-continuation>
 
