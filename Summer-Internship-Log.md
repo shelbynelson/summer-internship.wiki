@@ -17,6 +17,8 @@ The second link included this code: `import xml.etree.ElementTree as ET` to be a
 
 Kai also gave me a link to his XML parsing example to look through: <https://github.com/kaiiam/amazon-continuation>
 
+The remainder of the day included installing Anaconda, Ubantu, VSCode, and pip.
+
 My first project will be continuing Kai's Amazon continuum metagenomes project. Eventually, the hope is that I will be able to parse json formatted data from the European Bioinformatics Institute EBI API.
 
 
