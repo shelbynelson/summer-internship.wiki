@@ -13,6 +13,8 @@ Alise gave me two links to familiarize myself with XML parsing: <https://www.w3s
 
 I am having a little trouble understanding why someone would use attributes rather than just elements, but in the first link's [attribute section](https://www.w3schools.com/xml/xml_attributes.asp), it mentioned "... that metadata (data about data) should be stored as attributes, and the data itself should be stored as elements." This helped clear up some of the confusion.
 
+The second link included this code: `import xml.etree.ElementTree as ET` to be able to import the ElementTree for parsing the XML files.
+
 Kai also gave me a link to his XML parsing example to look through: <https://github.com/kaiiam/amazon-continuation>
 
 My first project will be continuing Kai's Amazon continuum metagenomes project. Eventually, the hope is that I will be able to parse json formatted data from the European Bioinformatics Institute EBI API.
