@@ -3,7 +3,7 @@ Welcome to Shelby Nelson's summer-internship notebook log.
 Each day, I will add to this notebook with my thoughts and notes throughout my internship experience. 
 
 ## Table of Contents
-**Week 1:** [[28.05.19|28.05.19]]
+**Week 1:**  [[28.05.19|28.05.19]], [[30.05.19|30.05.19]]
 
 ### **28.05.19**
 
@@ -21,5 +21,5 @@ The remainder of the day included installing Anaconda, Ubantu, VSCode, and pip.
 
 My first project will be continuing Kai's Amazon continuum metagenomes project. Eventually, the hope is that I will be able to parse json formatted data from the European Bioinformatics Institute EBI API.
 
-
+### **30.05.19**
 
