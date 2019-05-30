@@ -5,7 +5,7 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 ## Table of Contents
 **Week 1:**  [05.28.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#280519), [05.30.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#053019)
 
-**Week 2:**  [06.04.19], [06.05.19]
+**Week 2:**  [06.04.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#060419), [06.05.19]
 
 ### **05.28.19**
 
