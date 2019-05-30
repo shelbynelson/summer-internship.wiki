@@ -24,3 +24,5 @@ My first project will be continuing Kai's Amazon continuum metagenomes project. 
 ### **05.30.19**
 
 Really helpful: [XML in Python](https://docs.python.org/3/library/xml.etree.elementtree.html)
+
+Ken helped me with relearning regular expressions. I was able to match integers, floats, values with units, and latitude and longitude. I need to also add one for the day as some are "2012-07-05", others are "08-May-2018", and so forth.
