@@ -3,7 +3,7 @@ Welcome to Shelby Nelson's summer-internship notebook log.
 Each day, I will add to this notebook with my thoughts and notes throughout my internship experience. 
 
 ## Table of Contents
-**Week 1:**  [05.28.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#280519), [05.30.19]()
+**Week 1:**  [05.28.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#280519), [05.30.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#053019)
 
 ### **05.28.19**
 
