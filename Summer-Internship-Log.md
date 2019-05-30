@@ -5,6 +5,8 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 ## Table of Contents
 **Week 1:**  [05.28.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#280519), [05.30.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#053019)
 
+**Week 2:**  [06.04.19], [06.05.19]
+
 ### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
@@ -26,3 +28,7 @@ My first project will be continuing Kai's Amazon continuum metagenomes project. 
 Really helpful: [XML in Python](https://docs.python.org/3/library/xml.etree.elementtree.html)
 
 Ken helped me with relearning regular expressions. I was able to match integers, floats, values with units, and latitude and longitude. I need to also add one for the day as some are "2012-07-05", others are "08-May-2018", and so forth.
+
+### **06.04.19**
+
+### **06.05.19**
