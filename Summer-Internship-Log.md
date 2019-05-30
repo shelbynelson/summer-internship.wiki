@@ -3,9 +3,9 @@ Welcome to Shelby Nelson's summer-internship notebook log.
 Each day, I will add to this notebook with my thoughts and notes throughout my internship experience. 
 
 ## Table of Contents
-**Week 1:**  [[28.05.19|28.05.19]], [[30.05.19|30.05.19]]
+**Week 1:**  [05.28.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#280519), [05.30.19]()
 
-### **28.05.19**
+### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
 
@@ -21,5 +21,5 @@ The remainder of the day included installing Anaconda, Ubantu, VSCode, and pip.
 
 My first project will be continuing Kai's Amazon continuum metagenomes project. Eventually, the hope is that I will be able to parse json formatted data from the European Bioinformatics Institute EBI API.
 
-### **30.05.19**
+### **05.30.19**
 
