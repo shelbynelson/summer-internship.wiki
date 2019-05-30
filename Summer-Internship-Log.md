@@ -23,3 +23,4 @@ My first project will be continuing Kai's Amazon continuum metagenomes project. 
 
 ### **05.30.19**
 
+Really helpful: [XML in Python](https://docs.python.org/3/library/xml.etree.elementtree.html)
