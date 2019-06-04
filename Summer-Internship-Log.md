@@ -33,4 +33,6 @@ Ken helped me with relearning regular expressions. I was able to match integers,
 
 I was able to write three regexs to catch the various formats of the collection_date in this particular file. I was able to add new keys and assign the desired value. For example, I split depth: 15 m into depth_Value: 15 and depth_units: m. I converted the various forms of latitude and longitude into their own columns in the correct decimal format. There were a few other attributes I considered trying to edit. The collection_time category has entries like "10:55" and "1055". I could attempt to standardize this category.
 
+I was able to standardize the time category as well. It now prints in the format of "10:55". I was interested in separating the sample_cruise category into both the cruise name and time frame, but I am not sure if this is something that should be separated at the moment.
+
 ### **06.05.19**
