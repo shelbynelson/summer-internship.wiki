@@ -27,8 +27,10 @@ My first project will be continuing Kai's Amazon continuum metagenomes project. 
 
 Really helpful: [XML in Python](https://docs.python.org/3/library/xml.etree.elementtree.html)
 
-Ken helped me with relearning regular expressions. I was able to match integers, floats, values with units, and latitude and longitude. I need to also add one for the day as some are "2012-07-05", others are "08-May-2018", and so forth.
+Ken helped me with relearning regular expressions. I was able to match integers, floats, values with units, and latitude and longitude. I need to also add one for the date as some are "2012-07-05", others are "08-May-2018", and so forth.
 
 ### **06.04.19**
+
+I was able to write three regexs to catch the various formats of the collection_date in this particular file. I was able to add new keys and assign the desired value. For example, I split depth: 15 m into depth_Value: 15 and depth_units: m. I converted the various forms of latitude and longitude into their own columns in the correct decimal format. There were a few other attributes I considered trying to edit. The collection_time category has entries like "10:55" and "1055". I could attempt to standardize this category.
 
 ### **06.05.19**
