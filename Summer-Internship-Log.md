@@ -36,3 +36,4 @@ I was able to write three regexs to catch the various formats of the collection_
 I was able to standardize the time category as well. It now prints in the format of "10:55". I was interested in separating the sample_cruise category into both the cruise name and time frame, but I am not sure if this is something that should be separated at the moment.
 
 ### **06.05.19**
+I parsed the next xml file for Baltic Sea Surface Water Metagenome Project pretty easily. Initially, I was having trouble getting the information from the nested tags, but I drew a little tree flow to see which tags were nested into which area which helped when iterating over certain elements in the file.
