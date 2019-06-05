@@ -39,4 +39,5 @@ I was able to standardize the time category as well. It now prints in the format
 
 ### **06.05.19**
 I parsed the next xml file for Baltic Sea Surface Water Metagenome Project pretty easily. Initially, I was having trouble getting the information from the nested tags, but I drew a little tree flow to see which tags were nested into which area which helped when iterating over certain elements in the file.
+
 **Here** is the final produced [tsv file for the Baltic Sea Surface Water Metagenome](https://github.com/shelbynelson/summer-internship/blob/master/baltic-sea-surface-water/baltic_sea_all.tsv) file.
