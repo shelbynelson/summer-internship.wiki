@@ -7,6 +7,8 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 **Week 2:**  [06.04.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#060419), [06.05.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#060519)
 
+**Week 3:**  [06.18.19](), [06.19.19]()
+
 ### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
@@ -41,3 +43,9 @@ I was able to standardize the time category as well. It now prints in the format
 I parsed the next xml file for Baltic Sea Surface Water Metagenome Project pretty easily. Initially, I was having trouble getting the information from the nested tags, but I drew a little tree flow to see which tags were nested into which area which helped when iterating over certain elements in the file.
 
 **Here** is the final produced [tsv file for the Baltic Sea Surface Water Metagenome](https://github.com/shelbynelson/summer-internship/blob/master/baltic-sea-surface-water/baltic_sea_all.tsv) file.
+
+The next assignment I am working on is the Arctic Ocean Metagenome file and this file is not as consistent as the other two files I have already done. Its challenging to parse certain tag, value pairs when the values vary so much. For example, sometimes in the date columns they enter something like '42282', which is clearly not a date. Also how my code currently works, it accidentally mixes up dates and puts them in different columns, so I think it has to do with my if statements, but I need to fix those columns. There are a few other columns that id be interested in parsing, but apparently my current code is mixing data which is awful. So fixing that will be next task.
+
+### **06.18.19**
+
+### **06.19.19**
