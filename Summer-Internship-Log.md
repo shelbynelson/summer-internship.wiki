@@ -48,7 +48,13 @@ The next assignment I am working on is the Arctic Ocean Metagenome file and this
 
 ### **06.18.19**
 
-I think for now, I am putting the previous project of parsing the Arctic Ocean Metagenome file on hold and focusing on a new project. My new task is to parse a JSON file of the first project I did (Amazon Continuum) and see if the output is the same or different than my original XML parser. I am trying to use the same logic as the XML parser to be able to iterate over the different keys and values through the JSON file. Right now I am just printing the different sections of the file just to see if I can understand how the data is formatted and how I can access various pieces of data. I used Kai's command: `curl -X GET "https://www.ebi.ac.uk/metagenomics/api/v1/studies/PRJNA237344/samples" -H  "accept: application/json"`, to get the JSON data and I made it into a .txt file and also a .json file. There were hidden carriage returns and newlines throughout the file, so Ken gave me the following two methods of taking those characters out so that the json library could read/decode the file. The first method: `perl -pe 's/\r\n//g’ amazon.json > fixed.json` This method needs to be used on the command line before even running the program. The second method:
+I think for now, I am putting the previous project of parsing the Arctic Ocean Metagenome file on hold and focusing on a new project. My new task is to parse a JSON file of the first project I did (Amazon Continuum) and see if the output is the same or different than my original XML parser. I am trying to use the same logic as the XML parser to be able to iterate over the different keys and values through the JSON file. Right now I am just printing the different sections of the file just to see if I can understand how the data is formatted and how I can access various pieces of data. I used Kai's command: `curl -X GET "https://www.ebi.ac.uk/metagenomics/api/v1/studies/PRJNA237344/samples" -H  "accept: application/json"`, to get the JSON data and I made it into a .txt file and also a .json file. There were hidden carriage returns and newlines throughout the file, so Ken gave me the following two methods of taking those characters out so that the json library could read/decode the file. The first method: 
+
+      `perl -pe 's/\r\n//g’ amazon.json > fixed.json` 
+
+This method needs to be used on the command line before even running the program. 
+
+The second method:
 
      import json
      import re
