@@ -61,6 +61,9 @@ The second method:
       
      data = open('amazon.json').read()
      print(json.loads(re.sub('[\r\n]', '', data)))
-This method is used within the code and in my opinion, this is a "better" way to catch these errors in the program instead of manually having to change the file beforehand.
+This method is used within the code and in my opinion, this is a "better" way to catch these errors in the file instead of manually having to change the file beforehand.
+
+I was finally able to parse through the file and put it into a dictionary to be able to make the data frame. I went through and fixed very obvious errors, like for example if the units were null, my code would still make that units column. For whatever reason, I can't delete the "host-tax-id" or "species" columns, so those are both just empty columns. I went through and changed anywhere it said "&micro;" to the mu unicode. I also changed the degree units to just have the letter unit. There were a few other sections of the JSON file that I wasn't sure if it needed to go into the .tsv file. Like "links", "relationships", "runs", and "studies". If these are important, it is not difficult to go back and add these parts.
+
 
 ### **06.19.19**
