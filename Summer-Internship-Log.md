@@ -9,6 +9,8 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 **Week 3:**  [06.18.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#061819), [06.19.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#061919)
 
+**Week 4:**  [06.25.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#062519), [06.26.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#062619)
+
 ### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
@@ -70,6 +72,10 @@ I was finally able to parse through the file and put it into a dictionary to be 
 
 Today, I took on the project/idea of parsing through the coral reef biome JSON files. I wrote a program that got the JSON file from each page of the samples in the coral reef biome and then parsed the data to output one large 700-lined dataframe. 
 
-**Here** is the link to a [working output of all of the samples]() for the coral reef.
+**Here** is the link to a [working output of all of the samples](https://github.com/shelbynelson/summer-internship/blob/master/coral-reef/coral_reef_all_pgs_output.tsv) for the coral reef.
 
 I realized after rereading the instructions that Kai gave me, that I didn't really do what he asked, so I started to add code to my current program to be able to sort through the samples by various search/keyword terms. This will be something I continue to work on again next week.
+
+### **06.25.19**
+
+### **06.26.19**
