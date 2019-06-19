@@ -67,3 +67,9 @@ I was finally able to parse through the file and put it into a dictionary to be 
 
 
 ### **06.19.19**
+
+Today, I took on the project/idea of parsing through the coral reef biome JSON files. I wrote a program that got the JSON file from each page of the samples in the coral reef biome and then parsed the data to output one large 700-lined dataframe. 
+
+**Here** is the link to a [working output of all of the samples]() for the coral reef.
+
+I realized after rereading the instructions that Kai gave me, that I didn't really do what he asked, so I started to add code to my current program to be able to sort through the samples by various search/keyword terms. This will be something I continue to work on again next week.
