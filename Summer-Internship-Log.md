@@ -97,7 +97,7 @@ Today was a busy day. Initially in the day, I ran my program the same way I had 
 
 My project focus has shifted from trying to generalize the JSON parser to trying to get the parsed output from an XML file and a JSON file to compare the amount of samples in each file. For example, comparing the output from the [XML Amazon file](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum/amazon_cont_all.tsv) with the [JSON Amazon file](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum-json/raw_parsed_output_amazon.tsv). Alise suggested getting the biosample name like 'SAMN02628401' and possibly listing which ones are not in which file. Also, I could compare the number of fields and possibly list the column headers (the keys) that are missing in the different files. Actually, a more useful method would be checking if a file has certain columns. For example, the code could check if the file is missing latitude or something in particular. For now, I will look for, compare, and print the differences in the biosample names between the two types of file outputs. 
 
-The program I have right now finds all of the biosample names for both files and then for testing and debugging purposes, it prints the sample names that are in both, all of the samples, and then the samples that are not in both of the files. 
+The program I have right now finds all of the biosample names for both files and then for testing and debugging purposes, it prints the sample names that are in both, all of the samples, and then the samples that are not in both of the files as well as the number of samples that are in each. 
 
     in_both = first_file_d.intersection(sec_file_d)
     all_samples = first_file_d.union(sec_file_d)
