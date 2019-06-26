@@ -11,6 +11,9 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 **Week 4:**  [06.25.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#062519), [06.26.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#062619)
 
+**Week 5:**  [07.02.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#070219), [07.03.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#070319)
+
+
 ### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
@@ -82,7 +85,7 @@ I worked a shorter day today and I went back to the assignment I worked on on 6.
 
 ### **06.26.19**
 
-Initially in the day, I ran my program the same way I had for the past two days and it no longer worked. Ken was telling me the other day to not expect the code to read the file in the same order. I am specifically referring to when I was parsing a line like 'key: latitude, value: 54.61, unit: null'. I originally was parsing it to have the first loop catch key second catches value and third catches unit, but when I would run the program it would sometimes read it in a different order like unit, value, and key. Anyways, I apparently coded my parser in a similar way by having a counter and if the counter was a certain number, it would do some action and today, the file was read differently and therefore did not work. This was an extremely simple fix. I just changed those if statements into 'if key == 'data':' and everything worked exactly the same again. Just for testing purposes, I decided to run the Baltic JSON file through this parser and it worked! Although there are multiple columns that have the same data values but different column headers like 'environment (material)' and 'environment-material'. I talked with both Ken and Alise and they suggested that having the code parse the file is "good enough" for now, because normalizing the columns with regexs and other methods would be too large of a task at the moment. 
+Today was a busy day. Initially in the day, I ran my program the same way I had for the past two days and it no longer worked. Ken was telling me the other day to not expect the code to read the file in the same order. I am specifically referring to when I was parsing a line like 'key: latitude, value: 54.61, unit: null'. I originally was parsing it to have the first loop catch key second catches value and third catches unit, but when I would run the program it would sometimes read it in a different order like unit, value, and key. Anyways, I apparently coded my parser in a similar way by having a counter and if the counter was a certain number, it would do some action and today, the file was read differently and therefore did not work. This was an extremely simple fix. I just changed those if statements into 'if key == 'data':' and everything worked exactly the same again. Just for testing purposes, I decided to run the Baltic JSON file through this parser and it worked! Although there are multiple columns that have the same data values but different column headers like 'environment (material)' and 'environment-material'. I talked with both Ken and Alise and they suggested that having the code parse the file is "good enough" for now, because normalizing the columns with regexs and other methods would be too large of a task at the moment. 
 
 **Here** is the link to the [Amazon Continuum samples](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum-json/amazon_final_data_output.tsv) parsed without similar/repeat columns like "collection date" and "collection-date".
 
@@ -93,3 +96,17 @@ Initially in the day, I ran my program the same way I had for the past two days 
 **Here** is the link to the [Baltic Sea samples](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum-json/raw_parsed_output_baltic.tsv) parsed raw including similar/repeat columns like "collection date" and "collection-date".
 
 My project focus has shifted from trying to generalize the JSON parser to trying to get the parsed output from an XML file and a JSON file to compare the amount of samples in each file. For example, comparing the output from the [XML Amazon file](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum/amazon_cont_all.tsv) with the [JSON Amazon file](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum-json/raw_parsed_output_amazon.tsv). Alise suggested getting the biosample name like 'SAMN02628401' and possibly listing which ones are not in which file. Also, I could compare the number of fields and possibly list the column headers (the keys) that are missing in the different files. Actually, a more useful method would be checking if a file has certain columns. For example, the code could check if the file is missing latitude or something in particular. For now, I will look for, compare, and print the differences in the biosample names between the two types of file outputs. 
+
+The program I have right now finds all of the biosample names for both files and then for testing and debugging purposes, it prints the sample names that are in both, all of the samples, and then the samples that are not in both of the files. 
+
+    in_both = first_file_d.intersection(sec_file_d)
+    all_samples = first_file_d.union(sec_file_d)
+    not_in_both = all_samples - in_both
+
+I used intersection and union to be able to find the differences. Ideally, I want to find exactly which file doesn't have which samples. I will have to look into this further.
+
+### **07.02.19**
+
+
+### **07.03.19**
+
