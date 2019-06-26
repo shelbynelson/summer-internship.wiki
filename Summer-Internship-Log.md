@@ -80,8 +80,6 @@ I realized after rereading the instructions that Kai gave me, that I didn't real
 
 I worked a shorter day today and I went back to the assignment I worked on on 6.18.19. Based off Kai's guidance, I went back through and added the extra data that was with each sample. I currently added each key and value pair in the sections like runs, links, relationships, biome, and studies. So in the .tsv file I simply put the sections in the column titles, like for example, to get to the biome link, it would be relationship>biome>links>related>'The link', so I titled the column relationships links biome and so forth for the various links. I could try and combine the code I worked on last week on 6.19.19 to be able to "get" the JSON file from each of these links and then get the data from there. There is a lot of repeat information in each link, so I was considering making different .tsv files for each link in particular, but this might not be useful and I will need to ask. 
 
-**Here** is the link to the [Amazon Continuum samples without the extra links](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum-json/amazon_data_output.tsv).
-
 **Here** is the link to the [Amazon Continuum samples including the extra links](https://github.com/shelbynelson/summer-internship/blob/master/amazon-continuum-json/amazon_data_output_w_links.tsv).
 
 ### **06.26.19**
