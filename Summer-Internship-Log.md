@@ -125,7 +125,9 @@ Here is the output:
 
 It prints the total number of samples in both files and then lists the samples that are in the first file and that are not in the second file and vice versa. I am considering just writing this information to a text file so that it can be read easier. My next part of this is to check for certain columns, but I think I might want to redo the format of how I am printing the information. Specifically, to print all the info about the first file and then all the info about the second one that way it is clear to see what is and is not missing from each individual file. 
 
-I changed the program to write the output to the [comparison_output.txt]() file. I tinkered around and was trying to get the number of columns but every time, it would print the columns and then the rest of the code wouldn't work. I tried a few different methods for getting the length of the first line in the tsv file, but ultimately I had to revert it back to it's original code.
+I changed the program to write the output to the [comparison_output.txt](https://github.com/shelbynelson/summer-internship/blob/master/comparing-xml-json/comparison_output.txt) file. So that a user would ideally not be confused, the program now prints the following to the terminal: `The output has been written to "comparison_output.txt"`
+
+I tinkered around and was trying to get the number of columns but every time, it would print the columns and then the rest of the code wouldn't work. I tried a few different methods for getting the length of the first line in the tsv file, but ultimately I had to revert it back to it's original code.
 
 ### **07.03.19**
 
