@@ -107,6 +107,23 @@ I used intersection and union to be able to find the differences. Ideally, I wan
 
 ### **07.02.19**
 
+As of right now, the program comparing the .tsv outputs from the XML and JSON file accepts two .tsv files and works like this:
+
+    $ ./compare_xml_json.py raw_parsed_output_baltic.tsv baltic_sea_all.tsv
+
+Here is the output:
+
+    There are 25 samples in raw_parsed_output_baltic.tsv
+    
+    There are 37 samples in baltic_sea_all.tsv
+    
+    There are 0 samples in raw_parsed_output_baltic.tsv file that are not found in baltic_sea_all.tsv file:
+    
+    There are 12 samples in baltic_sea_all.tsv file that are not found in raw_parsed_output_baltic.tsv file:
+    ['SAMN03351365', 'SAMN03351397', 'SAMN03351409', 'SAMN03351406', 'SAMN03351415', 'SAMN03351399', 'SAMN03351395', 
+    'SAMN03351378', 'SAMN03351418', 'SAMN03351369', 'SAMN03351411', 'SAMN03351359']
+
+It prints the total number of samples in both files and then lists the samples that are in the first file and that are not in the second file and vice versa. I am considering just writing this information to a text file so that it can be read easier. My next part of this is to check for certain columns, but I think I might want to redo the format of how I am printing the information. Specifically, to print all the info about the first file and then all the info about the second one that way it is clear to see what is and is not missing from each individual file. 
 
 ### **07.03.19**
 
