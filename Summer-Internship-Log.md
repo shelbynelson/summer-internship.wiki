@@ -13,6 +13,7 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 **Week 5:**  [07.02.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#070219), [07.03.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#070319)
 
+**Week 6:**  [07.09.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#070919), [07.10.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#071019)
 
 ### **05.28.19**
 
@@ -131,3 +132,8 @@ I tinkered around and was trying to get the number of columns but every time, it
 
 ### **07.03.19**
 
+My new assignment: learning R programming. Eventually, the goal is to make a class so that HurwitzLab can use their themed colors and fonts when making plots and graphs in R. I began by taking the [Introduction to R for Data Science](https://www.edx.org/course/introduction-to-r-for-data-science-3) course from edX. Unfortunately, none of the exercises or practice problems were available, so I just opened RStudio and practiced along with the video instructor. I also realized my version of R was out of date and went through quite a hassle to update it, but in the end, it was successful. I practiced plotting small data frames and messed around with the different parameters that they have available. I want to look for more course guides to help learn the visualization aspect a bit more.
+
+### **07.09.19**
+
+### **07.10.19**
