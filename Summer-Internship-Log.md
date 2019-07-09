@@ -136,4 +136,12 @@ My new assignment: learning R programming. Eventually, the goal is to make a cla
 
 ### **07.09.19**
 
+Practice:
+
+      ggplot(data=mpg)+geom_smooth(mapping=aes(x=displ,y=hwy,color=drv))+geom_point(mapping=aes(x=displ,y=hwy,color=drv))
+
+Plot:
+
+
+
 ### **07.10.19**
