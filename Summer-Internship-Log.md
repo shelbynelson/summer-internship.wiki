@@ -140,6 +140,7 @@ Practice:
 
       ggplot(data=mpg)+geom_smooth(mapping=aes(x=displ,y=hwy,color=drv))+geom_point(mapping=aes(x=displ,y=hwy,color=drv))
 
+      ggplot(data = mpg,mapping = aes(x=displ,y=hwy,color=drv)) + geom_smooth()+ geom_point()
 Plot:
 
 
