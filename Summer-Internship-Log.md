@@ -136,11 +136,8 @@ My new assignment: learning R programming. Eventually, the goal is to make a cla
 
 ### **07.09.19**
 
+Today, Alise showed me the [R for Data Science](https://r4ds.had.co.nz/) book and it is extremely more informative in comparison to the online courses I took last week.
 Practice:
-
-      ggplot(data=mpg)+geom_smooth(mapping=aes(x=displ,y=hwy,color=drv))+geom_point(mapping=aes(x=displ,y=hwy,color=drv))
-
-another way to write it:
 
       ggplot(data = mpg,mapping = aes(x=displ,y=hwy,color=drv)) + geom_smooth()+ geom_point()
 Plot:
