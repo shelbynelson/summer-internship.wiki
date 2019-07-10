@@ -15,6 +15,8 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 **Week 6:**  [07.09.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#070919), [07.10.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#071019)
 
+**Week 7:**  [07.16.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#071619), [07.17.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#071719)
+
 ### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
@@ -151,3 +153,17 @@ Bar chart:
 ![Bar Plot](https://github.com/shelbynelson/summer-internship/blob/master/R-practice/DiamondData.jpeg)
 
 ### **07.10.19**
+
+Today, I continued reading the book and learned more about mutating data to find averages and other stats about the data.
+
+I thought I would take my first stab at a TidyTuesday, this week's is the [Women's World Cup Results](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-07-09). I decided to just use the data from team USA. In particular, I plotted each score from each game per year from the range of data (1991-2019). I also added the smooth line/trendline. I also finally figured out how to add titles, subtitles, and change the axis labels. The following is the code I used to generate the plot:
+
+     ggplot(data = filter(wwc_outcomes,team=="USA"))+geom_point(mapping=aes(x=year,y=score),color="red")+geom_smooth(mapping=aes(x=year,y=score),se=FALSE)+labs(title="USA's Women's World Cup Scores",subtitle= "1991-2019",x="Year",y="Score")
+
+![TT Plot](https://github.com/shelbynelson/summer-internship/blob/master/tidytuesday/070919/USA_WWC_Scores.jpeg)
+
+I also finally made it into an [R script](https://github.com/shelbynelson/summer-internship/blob/master/tidytuesday/070919/USA_WWC_Script.R), which can be run to reproduce the plot above.
+
+### **07.16.19**
+
+### **07.17.19**
