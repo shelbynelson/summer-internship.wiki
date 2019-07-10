@@ -136,18 +136,18 @@ My new assignment: learning R programming. Eventually, the goal is to make a cla
 
 ### **07.09.19**
 
-Today, Alise showed me the [R for Data Science](https://r4ds.had.co.nz/) book and it is extremely more informative in comparison to the online courses I took last week.
-Practice:
+Today, Alise showed me the [R for Data Science](https://r4ds.had.co.nz/) book and it is extremely more informative in comparison to the online courses I took last week. The following two plots are just simple lines of code that can create these detailed graphs and charts. The data for both of these are loaded in from data(), which I am using until I feel comfortable with using other data. The first plot is about miles per gallon for cars and the second plot is about the cut of a diamond.
+
+Scatterplot and smooth line:
 
       ggplot(data = mpg,mapping = aes(x=displ,y=hwy,color=drv)) + geom_smooth()+ geom_point()
-Plot:
 
-Bar plot:
+![Plot](https://github.com/shelbynelson/summer-internship/blob/master/R-practice/CarsData.jpeg)
 
- 
- 
- 
- 
- ggplot(data=diamonds)+geom_bar(mapping=aes(x=cut,fill=color))
+Bar chart:
+
+     ggplot(data=diamonds)+geom_bar(mapping=aes(x=cut,fill=color))
+
+![Bar Plot](https://github.com/shelbynelson/summer-internship/blob/master/R-practice/DiamondData.jpeg)
 
 ### **07.10.19**
