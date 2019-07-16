@@ -184,4 +184,14 @@ Here is the [code](https://github.com/shelbynelson/summer-internship/blob/master
 
 There are still quite a few things I don't understand/know how to do. I wasn't able to change the legend title without changing the data.frame's column header, but then that would mess up the data. Also, I went to install ggimage, but apparently you have to jump through hoops if you're going to do that, so I will have to try that at another time. I think tomorrow, I will try creating a theme that can be used universally within HurwitzLab, like Alise originally wanted/intended!
 
+Some other links for me:
+
+[Modifying Themes](https://ggplot2.tidyverse.org/reference/theme.html)
+
+[Predefined Colors](http://sape.inf.usi.ch/quick-reference/ggplot2/colour) 
+
+[Point Shapes](http://www.sthda.com/english/wiki/ggplot2-point-shapes)
+
+[How to use Lubridate](https://lubridate.tidyverse.org/)
+
 ### **07.17.19**
