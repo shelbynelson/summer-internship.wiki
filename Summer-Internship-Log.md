@@ -170,4 +170,16 @@ Here's a [link](https://github.com/jmcastagnetto/tidytuesday-kludges/tree/master
 
 [This](https://github.com/catrwilliams/rprojects/blob/master/tidytuesday/Womens_World_Cup.Rmd) is great for seeing how to set a theme by catrwilliams.
 
+I spent the beginning of the day looking through #tidytuesday on Twitter. Specifically, I was trying to read their code to see how much of it I could understand based off of the book. The above links, plus others I did not link, helped me to understand how some of the packages and functions work together to create really unique plots.
+
+For the remainder of the day, I took a stab at a past tidytuesday: [UFO Sightings](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-06-25). It had thousands of observations across the world with other information like UFO shape size, time it happened, and the length of the encounter. I chose to filter the data by United States>Arizona>Tucson> and then between 1990-2015. The following is what my very initial plot looked like:
+
+![Initial Plot](https://github.com/shelbynelson/summer-internship/blob/master/tidytuesday/062519/Tucson_UFO_initial_plot.jpeg)
+
+Then after a lot of time looking at various help pages, I was able to get this plot:
+
+!["Final" Plot](https://github.com/shelbynelson/summer-internship/blob/master/tidytuesday/062519/Tucson_UFO_Sightings_90-15.jpeg)
+
+There are still quite a few things I don't understand/know how to do. I wasn't able to change the legend title without changing the data.frame's column header, but then that would mess up the data. Also, I went to install ggimage, but apparently you have to jump through hoops if you're going to do that, so I will have to try that at another time.  
+
 ### **07.17.19**
