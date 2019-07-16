@@ -166,4 +166,6 @@ I also finally made it into an [R script](https://github.com/shelbynelson/summer
 
 ### **07.16.19**
 
+Here's a [link](https://github.com/jmcastagnetto/tidytuesday-kludges/tree/master/2019-07-09-womens_world_cup_results) to jmcastagnetto's plots and code for making a "lollipop" chart and a ggridges plot, for my own future reference.
+
 ### **07.17.19**
