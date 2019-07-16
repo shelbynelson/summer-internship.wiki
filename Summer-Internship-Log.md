@@ -180,6 +180,8 @@ Then after a lot of time looking at various help pages, I was able to get this p
 
 !["Final" Plot](https://github.com/shelbynelson/summer-internship/blob/master/tidytuesday/062519/Tucson_UFO_Sightings_90-15.jpeg)
 
-There are still quite a few things I don't understand/know how to do. I wasn't able to change the legend title without changing the data.frame's column header, but then that would mess up the data. Also, I went to install ggimage, but apparently you have to jump through hoops if you're going to do that, so I will have to try that at another time.  
+Here is the [code](https://github.com/shelbynelson/summer-internship/blob/master/tidytuesday/062519/UFO_sightings.R) for the above plot. I do really like how it is basically four lines of code and it could probably be reduced to three lines. The first line for getting the data, second for tidying/transforming the data, and the third for creating the plot.
+
+There are still quite a few things I don't understand/know how to do. I wasn't able to change the legend title without changing the data.frame's column header, but then that would mess up the data. Also, I went to install ggimage, but apparently you have to jump through hoops if you're going to do that, so I will have to try that at another time. I think tomorrow, I will try creating a theme that can be used universally within HurwitzLab, like Alise originally wanted/intended!
 
 ### **07.17.19**
