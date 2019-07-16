@@ -168,4 +168,6 @@ I also finally made it into an [R script](https://github.com/shelbynelson/summer
 
 Here's a [link](https://github.com/jmcastagnetto/tidytuesday-kludges/tree/master/2019-07-09-womens_world_cup_results) to jmcastagnetto's plots and code for making a "lollipop" chart and a ggridges plot, for my own future reference.
 
+[This](https://github.com/catrwilliams/rprojects/blob/master/tidytuesday/Womens_World_Cup.Rmd) is great for seeing how to set a theme by catrwilliams.
+
 ### **07.17.19**
