@@ -17,6 +17,8 @@ Each day, I will add to this notebook with my thoughts and notes throughout my i
 
 **Week 7:**  [07.16.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#071619), [07.17.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#071719)
 
+**Week 8:**  [07.23.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#072319), [07.24.19](https://github.com/shelbynelson/summer-internship/wiki/Summer-Internship-Log#072419)
+
 ### **05.28.19**
 
 I initially created this repository, [summer-internship](https://github.com/shelbynelson/summer-internship), as well as downloaded Anaconda to my computer. Next, I started this github wiki to document my progress through the summer.
@@ -195,3 +197,9 @@ Some other links for me:
 [How to use Lubridate](https://lubridate.tidyverse.org/)
 
 ### **07.17.19**
+
+Today, I put together the Hurwitz Lab Theme! Through lots of trial and error, I was able to pick out a color scheme as well as set parameters for the plots. I am starting to make a "guide" for the theme, which can be found [here](https://github.com/shelbynelson/summer-internship/blob/master/hurwitz-lab-theme-r/Hurwitz-Theme.md). I need to clean up the code, finish the guide, and post the code in an easily digestible way. This is a mission for next week.
+
+### **07.23.19**
+
+### **07.24.19**
