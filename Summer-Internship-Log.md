@@ -204,6 +204,6 @@ Today, I put together the Hurwitz Lab Theme! Through lots of trial and error, I 
 
 I have finished the [theme code](https://github.com/shelbynelson/summer-internship/blob/master/hurwitz-lab-theme-r/Hurwitz_Theme_Code.R) and the [documentation](https://github.com/shelbynelson/summer-internship/blob/master/hurwitz-lab-theme-r/Hurwitz-Theme.md).
 
-I will now begin a new project that involves everything I have learned over this internship. I will first parse a file, followed by plotting it in R, and making a markdown of the data and plots.
+I will now begin a new project that involves everything I have learned over this internship. I will first parse a file, followed by plotting it in R, and making a markdown of the data and plots. 
 
 ### **07.24.19**
